@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: darksalmon;
+}
+h1{
+    font-size: 50px;
+}
+.Hammare{
+    max-width: 100px;
+    max-height: 100px;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+nav{
+    border: 1.5px solid black;
+}
+.yxabild{
+    height: 275px;
+    width: 275px;
+}
+article{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
+h2{
+    text-align: center;
+}
+footer{
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 1px;
+}
+.biltema{
+    margin-right: 400px;
+    margin-left: 150px;
+}
+.jula{
+    margin-right: 500px;
+}
+.bauhaus{
+    margin-right: 50px;
+}
